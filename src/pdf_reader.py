@@ -23,7 +23,7 @@ for i in range(len(names_file)):
         width_pt, height_pt = rect.width, rect.height
         width_in, height_in = width_pt / 72, height_pt / 72
 
-        # 4. Renderizar a 300 DPI
+        # 4. Renderizar a 400 DPI
         pix = page.get_pixmap(dpi=400)
 
         # 5. Guardar en temp/
